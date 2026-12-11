@@ -1,6 +1,6 @@
 # Shortest Path Blitz — Fastest Solver
 
-[![make.fun](https://make.fun/badge.svg)](https://make.fun)
+[![make.fun bounty](https://make.fun/badge.svg)](https://make.fun/bounty/u-hamsyh-shortest-path-blitz-fastest-solver-wins-2c8a95d6)
 [![Python 3.13](https://img.shields.io/badge/python-3.13-blue.svg)](https://www.python.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
